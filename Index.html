@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>254-Pulse — Kenyan Culture, Auto, Tech & Lifestyle</title>
+    <meta name="description" content="254-Pulse covers Kenyan car culture, tech trends, business spotlights, and everyday lifestyle stories." />
+
+    <!-- Google AdSense Verification Script -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2858562665368136" crossorigin="anonymous"></script>
+
+    <style>
+      :root {
+        --bg: #f8f9fa;
+        --surface: #ffffff;
+        --text: #14171a;
+        --muted: #5a6570;
+        --accent: #0f766e;
+        --accent-dark: #0d5e58;
+        --border: #e5e9ed;
+        --max-width: 1120px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header & Navigation */
+      header {
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      .nav-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 68px;
+      }
+
+      .logo {
+        font-size: 1.35rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      .logo span {
+        color: var(--accent);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 24px;
+        list-style: none;
+        font-size: 0.95rem;
+        font-weight: 500;
+      }
+
+      .nav-links a:hover {
+        color: var(--accent);
+      }
+
+      .menu-toggle {
+        display: none;
+        background: none;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-size: 1rem;
+        cursor: pointer;
+        color: var(--text);
+      }
+
+      /* Hero Featured Article */
+      .hero {
+        padding: 36px 0 24px;
+      }
+
+      .hero-card {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+
+      .hero-image {
+        background: linear-gradient(135deg, #0f172a, #0f766e);
+        min-height: 280px;
+        display: flex;
+        align-items: flex-end;
+        padding: 24px;
+        color: #fff;
+      }
+
+      .hero-image-label {
+        background: rgba(0, 0, 0, 0.55);
+        padding: 6px 12px;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .hero-content {
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .tag {
+        display: inline-block;
+        color: var(--accent);
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 10px;
+      }
+
+      .hero-content h1 {
+        font-size: 1.85rem;
+        line-height: 1.25;
+        margin-bottom: 12px;
+      }
+
+      .hero-content p {
+        color: var(--muted);
+        margin-bottom: 20px;
+        font-size: 0.98rem;
+      }
+
+      .meta {
+        font-size: 0.82rem;
+        color: var(--muted);
+        margin-bottom: 18px;
+      }
+
+      .btn {
+        display: inline-block;
+        align-self: flex-start;
+        background: var(--accent);
+        color: #fff;
+        padding: 10px 18px;
+        border-radius: 6px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        transition: background 0.15s ease;
+      }
+
+      .btn:hover {
+        background: var(--accent-dark);
+      }
+
+      /* Section Header */
+      .section-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 28px 0 18px;
+      }
+
+      .section-header h2 {
+        font-size: 1.35rem;
+      }
+
+      /* Articles Grid */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-bottom: 40px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .card-banner {
+        height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 700;
+        font-size: 1rem;
+        letter-spacing: 0.03em;
+      }
+
+      .banner-auto { background: linear-gradient(135deg, #1e293b, #334155); }
+      .banner-tech { background: linear-gradient(135deg, #0f766e, #115e59); }
+      .banner-biz { background: linear-gradient(135deg, #3730a3, #4f46e5); }
+      .banner-life { background: linear-gradient(135deg, #b45309, #d97706); }
+      .banner-guide { background: linear-gradient(135deg, #0369a1, #0284c7); }
+      .banner-culture { background: linear-gradient(135deg, #7c2d12, #9a3412); }
+
+      .card-body {
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      .card-body h3 {
+        font-size: 1.08rem;
+        line-height: 1.35;
+        margin-bottom: 8px;
+      }
+
+      .card-body p {
+        font-size: 0.9rem;
+        color: var(--muted);
+        margin-bottom: 14px;
+        flex: 1;
+      }
+
+      .read-more {
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .read-more:hover {
+        text-decoration: underline;
+      }
+
+      /* Newsletter Box */
+      .newsletter {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 32px;
+        text-align: center;
+        margin-bottom: 48px;
+      }
+
+      .newsletter h2 {
+        font-size: 1.4rem;
+        margin-bottom: 8px;
+      }
+
+      .newsletter p {
+        color: var(--muted);
+        max-width: 520px;
+        margin: 0 auto 20px;
+        font-size: 0.95rem;
+      }
+
+      .newsletter-form {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        max-width: 460px;
+        margin: 0 auto;
+        flex-wrap: wrap;
+      }
+
+      .newsletter-form input[type="email"] {
+        flex: 1;
+        min-width: 220px;
+        padding: 10px 14px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        font-size: 0.95rem;
+      }
+
+      .newsletter-form button {
+        background: var(--accent);
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 10px 20px;
+        font-size: 0.95rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .newsletter-form button:hover {
+        background: var(--accent-dark);
+      }
+
+      /* Footer */
+      footer {
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        padding: 32px 0;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      .footer-grid {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .footer-links {
+        display: flex;
+        gap: 18px;
+        list-style: none;
+        flex-wrap: wrap;
+      }
+
+      .footer-links a:hover {
+        color: var(--accent);
+      }
+
+      /* Responsive */
+      @media (max-width: 900px) {
+        .hero-card {
+          grid-template-columns: 1fr;
+        }
+        .grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 640px) {
+        .menu-toggle {
+          display: block;
+        }
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 68px;
+          left: 0;
+          right: 0;
+          background: var(--surface);
+          border-bottom: 1px solid var(--border);
+          flex-direction: column;
+          padding: 16px 20px;
+          gap: 14px;
+        }
+        .nav-links.open {
+          display: flex;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .hero-content {
+          padding: 22px;
+        }
+        .hero-content h1 {
+          font-size: 1.45rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container nav-bar">
+        <a href="index.html" class="logo">254-<span>Pulse</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#latest">Latest</a></li>
+          <li><a href="#auto">Auto Culture</a></li>
+          <li><a href="#tech">Tech</a></li>
+          <li><a href="#business">Business</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Featured Story -->
+      <section class="hero">
+        <article class="hero-card">
+          <div class="hero-image">
+            <span class="hero-image-label">Featured Story</span>
+          </div>
+          <div class="hero-content">
+            <span class="tag">Kenyan Car Culture</span>
+            <h1>Inside Nairobi's Growing Weekend Car Meets and Build Scene</h1>
+            <p>
+              From clean daily drivers to imported classics, local enthusiasts are turning weekend parking lots into thriving communities for photography, modding tips, and networking.
+            </p>
+            <div class="meta">By 254-Pulse Editorial · December 2026 · 4 min read</div>
+            <a href="#auto" class="btn">Read Full Story</a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Latest Articles Grid -->
+      <section id="latest">
+        <div class="section-header">
+          <h2>Latest Stories</h2>
+        </div>
+
+        <div class="grid">
+          <article class="card" id="auto">
+            <div class="card-banner banner-auto">AUTO BUYER'S GUIDE</div>
+            <div class="card-body">
+              <span class="tag">Auto</span>
+              <h3>What to Check Before Importing a Used Car to Kenya</h3>
+              <p>
+                A practical checklist covering auction sheets, age limits, inspection certificates, and budgeting for clearing and registration fees.
+              </p>
+              <a href="#contact" class="read-more">Read article →</a>
+            </div>
+          </article>
+
+          <article class="card" id="tech">
+            <div class="card-banner banner-tech">DIGITAL TOOLS</div>
+            <div class="card-body">
+              <span class="tag">Tech</span>
+              <h3>Simple AI & Automation Workflows for Small Creators</h3>
+              <p>
+                How solo creators and small online stores are cutting hours off editing, scheduling, and customer replies using lightweight web tools.
+              </p>
+              <a href="#contact" class="read-more">Read article →</a>
+            </div>
+          </article>
+
+          <article class="card" id="business">
+            <div class="card-banner banner-biz">ONLINE BUSINESS</div>
+            <div class="card-body">
+              <span class="tag">Business</span>
+              <h3>Launching an E-Commerce Store: Lessons From Year One</h3>
+              <p>
+                Pricing for local demand, building buyer trust on social media, and setting up smooth checkout flows that reduce abandoned carts.
+              </p>
+              <a href="#contact" class="read-more">Read article →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-banner banner-life">WEEKEND DRIVES</div>
+            <div class="card-body">
+              <span class="tag">Lifestyle</span>
+              <h3>5 Scenic Road Trip Routes Outside the City</h3>
+              <p>
+                Escape the weekday traffic with reliable tarmac routes, fuel stops, and viewpoints worth waking up early for.
+              </p>
+              <a href="#contact" class="read-more">Read article →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-banner banner-guide">CREATOR ECONOMY</div>
+            <div class="card-body">
+              <span class="tag">Guides</span>
+              <h3>How to Turn Short-Form Video Into a Sustainable Channel</h3>
+              <p>
+                Consistent hooks, audio pacing, and why tracking retention beats chasing viral spikes on Reels, TikTok, and YouTube Shorts.
+              </p>
+              <a href="#contact" class="read-more">Read article →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-banner banner-culture">COMMUNITY</div>
+            <div class="card-body">
+              <span class="tag">Culture</span>
+              <h3>Spotlight: Young Builders Shaping Local Street Style</h3>
+              <p>
+                Meet the photographers, designers, and garage owners documenting modern Kenyan youth culture from the ground up.
+              </p>
+              <a href="#contact" class="read-more">Read article →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="newsletter" id="about">
+        <h2>Stay in the Loop with 254-Pulse</h2>
+        <p>
+          Get our weekly roundup of car culture highlights, practical tech guides, and local business stories delivered straight to your inbox.
+        </p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing to 254-Pulse!');">
+          <input type="email" placeholder="you@example.com" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container footer-grid">
+        <div>© 2026 <strong>254-Pulse</strong>. All rights reserved.</div>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Privacy Policy</a></li>
+          <li><a href="#contact">Terms</a></li>
+          <li><a href="mailto:hello@254-pulse.example">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("open");
+      });
+
+      navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+        });
+      });
+    </script>
+  </body>
+</html>
